@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body style="background-image: url('bg.jpg'); background-size: cover;">
+<script src="https://lf-cdn.coze.cn/obj/unpkg/flow-platform/chat-app-sdk/1.2.0-beta.10/libs/cn/index.js"></script>
+<script>
+  new CozeWebSDK.WebChatClient({
+    config: {
+      bot_id: '7537584067177791488',
+    },
+    componentProps: {
+      title: 'Coze',
+    },
+    auth: {
+      type: 'token',
+      token: 'pat_0hAKxXtbipB5pIDihn8RbPOjRVUGh3BSjkMZPZWAJJyyQkDiLZiTgASL0AoTJKKk',
+      onRefreshToken: function () {
+        return 'pat_0hAKxXtbipB5pIDihn8RbPOjRVUGh3BSjkMZPZWAJJyyQkDiLZiTgASL0AoTJKKk'
+      }
+    }
+  });
+</script>
+</body>
+</html>
